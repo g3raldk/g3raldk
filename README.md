@@ -27,6 +27,7 @@ I'm an IT consultant from Vienna, Austria, and a partner at [ITdesign](https://w
 - 📡 Zigbee through Zigbee2MQTT, Matter and Thread through two OpenThread border routers, plus plenty of Shellys via Wi-Fi and Philips Hue. My DHCP reservation list is nearly longer than my contact list.
 - 🔌 ESP32 + ESPHome: Bluetooth proxies, a touch panel in the kitchen, more on the way (my order history agrees)
 - ☁️ Local-first: if a light switch needs the cloud to work, it doesn't get into my home
+- 🔧 The lab behind my smart home: UniFi firewalls, APs and switches, Synology as data store, NUC 15 Pro running Proxmox, where every half-baked idea gets its own VM
 
 ![Home Assistant](badges/home-assistant.svg)
 ![ESPHome](badges/esphome.svg)
