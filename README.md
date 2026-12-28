@@ -2,7 +2,7 @@
 
 **Exchange by day · ESPHome by night · YAML in between 💪**
 
-I'm an IT consultant from Vienna, Austria, and a partner at [ITdesign](https://www.itdesign.at), a vendor-independent IT consultancy. For more than 30 years I've been making sure e-mail ends up where it belongs, and explaining why it didn't. Once the laptop is closed, the tinkering starts: my apartment runs on Home Assistant, a growing number of ESP32 boards and a 3D printer that keeps printing homes for them.
+I'm an IT consultant from Vienna, Austria, and a partner at a vendor-independent IT consultancy. For more than 30 years I've been making sure e-mail ends up where it belongs, and explaining why it didn't. Once the laptop is closed, the tinkering starts: my apartment runs on Home Assistant, a growing number of ESP32 boards and a 3D printer that keeps printing homes for them.
 
 ### 💼 Day job
 
